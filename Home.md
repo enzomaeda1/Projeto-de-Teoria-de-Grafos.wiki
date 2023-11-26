@@ -8,7 +8,6 @@
 
 **Gustavo Fernandes Costa - 32161093**
 
-
 # Projeto - Grafo dos locais de São Paulo
 
 ## Objetivo do projeto
