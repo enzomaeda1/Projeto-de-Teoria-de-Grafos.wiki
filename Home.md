@@ -3,7 +3,7 @@
 
 # Projeto - Grafo dos locais de São Paulo
 
-**Membros: **
+**Membros:**
 
 **Enzo Ryo Maeda Kanbayashi - 41928369**
 
