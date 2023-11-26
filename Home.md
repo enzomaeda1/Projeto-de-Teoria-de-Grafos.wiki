@@ -95,3 +95,30 @@ A primeira linha é o número de vértices.
 A segunda linha é o número de arestas.
 
 A terceira é a linha que contém as informações da aresta onde o primeiro número é o número do vértice inicial, o segundo o vértice final e o terceiro o peso da aresta ou distância entre as duas vértices.
+
+**Exemplo do grafo.txt:**
+
+50
+
+150
+
+1 2 5
+
+1 3 8
+
+1 4 6
+
+1 5 10
+
+1 6 5
+
+1 7 9
+
+1 8 9
+
+1 9 22
+
+1 10 8
+
+1 11 7
+
