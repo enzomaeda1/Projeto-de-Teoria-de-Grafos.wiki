@@ -21,7 +21,7 @@ Os dois objetivos contemplados pela ODS são:
 
 • 13 - Ação contra a mudança global do clima
 
-## Locais selecionados
+## Lista dos Locais
 
 Foram selecionados:
 
