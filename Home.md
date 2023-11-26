@@ -87,3 +87,11 @@ Foram selecionados:
 ## Grafo do projeto
 
 ![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/80228173/ab9942de-8944-4550-8898-751ea9af48f8)
+
+# Como o arquivo grafo.txt funciona:
+
+A primeira linha é o número de vértices. 
+
+A segunda linha é o número de arestas.
+
+A terceira é a linha que contém as informações da aresta onde o primeiro número é o número do vértice inicial, o segundo o vértice final e o terceiro o peso da aresta ou distância entre as duas vértices.
