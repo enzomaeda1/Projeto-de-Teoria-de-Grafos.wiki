@@ -3,7 +3,7 @@
 
 # Projeto - Grafo dos locais de São Paulo
 
-**Membros:**
+# Membros
 
 **Enzo Ryo Maeda Kanbayashi - 41928369**
 
@@ -125,3 +125,23 @@ A terceira é a linha que contém as informações da aresta onde o primeiro nú
 # Interface do Menu do programa
 ![Capturar](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/ee1ba2fa-626f-471f-bb72-1e48a06ff367)
 
+# Opções
+
+**Entradas inválidas:** O programa rejeita qualquer valor de entrada que não seja os que estão no menu.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/76ef5e1b-2ee4-4330-98ad-dc7e20ffd968)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/9c97f904-9c9f-4bf4-b9e9-da901faf49ac)
+
+**1. Inserir Vértice:** Pede para o usuário digitar um novo vértice para inserir no grafo. Não haverá inserção se o vértice já existir no grafo.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/4d53bd81-ff27-4064-aecb-66eef396a682)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/1b6604d3-8347-4194-bca5-426f5ea37d21)
+
+**2. Inserir aresta:** Pede para o usuário digitar o número dos dois vértices que serão interligados pela nova aresta e pede para digitar o valor (nesse caso em km) dessa nova aresta.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/a1b54bd0-6584-4af1-a644-737b9a0d124d)
+
+**3. Remover vértice:** Pede para o usuário digitar o número do vértice a ser removido, caso ele exista no grafo. O vértice removido não aparecerá no novo grafo gerado.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/51ae9abc-03b1-46ce-83bd-80dce6ea7a10)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/2c9c41cc-29b6-4b20-b9a2-832dcc9b7ca1)
