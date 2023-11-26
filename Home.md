@@ -227,6 +227,22 @@ A terceira é a linha que contém as informações da aresta onde o primeiro nú
 ![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/31558bc5-f498-42ec-a6f4-54e3236db805)
 ![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/06ca0c42-6bbe-44ef-9c33-5a3598592b2a)
 
+**mainTeste.cpp:**
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/b90d5aa8-1fe5-4706-b752-d75db53ff4de)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/222208bf-090d-42db-b787-f9df0c979a8f)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/58786fbc-059a-4cd0-b94f-ed1c803356fd)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/50706e35-e7cb-4d5b-a17e-de0d85f1125e)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/a5af0b7e-edc3-452d-bd04-e73c68cd6b60)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/3bb07daa-9fe6-4475-b11a-fb9d478cdbc6)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/f99c277e-e4d6-44af-8fe1-c4cfb58d8126)
+
+**grafo2.txt:** Arquivo de texto da iteração mais recente do grafo (modificada).
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/d014391c-55b4-4646-ae0f-060308d9dc77)
+
+...
+
 
 
 
