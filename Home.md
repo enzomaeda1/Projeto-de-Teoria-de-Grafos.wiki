@@ -189,6 +189,10 @@ A terceira é a linha que contém as informações da aresta onde o primeiro nú
 
 ![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/44169996-c065-4b59-a028-bf32f562b2f7)
 
+**13. Sair:** Encerra o programa e libera o espaço que ele ocupou.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/d094b327-2731-43ac-a48f-86642b40b05b)
+
 
 
 
