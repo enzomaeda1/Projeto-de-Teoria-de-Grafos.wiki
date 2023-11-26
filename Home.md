@@ -2,11 +2,11 @@
 
 Membros:  
 
-Enzo Ryo Maeda Kanbayashi - 41928369
+**Enzo Ryo Maeda Kanbayashi - 41928369**
 
-Gustavo Aragão Guedes - 32089678
+**Gustavo Aragão Guedes - 32089678**
 
-Gustavo Fernandes Costa - 32161093
+**Gustavo Fernandes Costa - 32161093**
 
 
 # Projeto - Grafo dos locais de São Paulo
