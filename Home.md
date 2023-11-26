@@ -11,6 +11,10 @@
 
 **Gustavo Fernandes Costa - 32161093**
 
+## Vídeo do projeto
+
+https://youtu.be/GDbQ1DRFzG4
+
 ## Objetivo do projeto
 
 Reduzir a poluição do estado de São Paulo através da otimização de rotas entre os pontos da cidade.
