@@ -122,3 +122,6 @@ A terceira é a linha que contém as informações da aresta onde o primeiro nú
 
 1 11 7
 
+# Interface do Menu do programa
+![Capturar](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/ee1ba2fa-626f-471f-bb72-1e48a06ff367)
+
