@@ -31,10 +31,6 @@ Foram selecionados:
 
 • Shoppings
 
-## Grafo do projeto
-
-![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/80228173/ab9942de-8944-4550-8898-751ea9af48f8)
-
 ## Locais do projeto
 
 1) Parque Ibirapuera
@@ -87,3 +83,7 @@ Foram selecionados:
 48) Edifício Altino Arantes
 49) Teatro Municipal de São Paulo
 50) Museu Catavento
+
+## Grafo do projeto
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/80228173/ab9942de-8944-4550-8898-751ea9af48f8)
