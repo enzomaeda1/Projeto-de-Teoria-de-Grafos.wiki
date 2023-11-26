@@ -1,9 +1,9 @@
-# Bem vindo a página do GitHub do projeto de Teoria dos Grafos sobre locais de São Paulo
+# Bem vindo a página do GitHub do projeto de Teoria dos Grafos sobre os locais de São Paulo
 
 
 # Projeto - Grafo dos locais de São Paulo
 
-# Membros
+## Membros
 
 **Enzo Ryo Maeda Kanbayashi - 41928369**
 
@@ -88,7 +88,7 @@ Foram selecionados:
 
 ![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/80228173/ab9942de-8944-4550-8898-751ea9af48f8)
 
-# Como o arquivo grafo.txt funciona:
+## Como o arquivo grafo.txt funciona:
 
 A primeira linha é o número de vértices. 
 
@@ -122,10 +122,10 @@ A terceira é a linha que contém as informações da aresta onde o primeiro nú
 
 1 11 7
 
-# Interface do Menu do programa
+## Interface do Menu do programa
 ![Capturar](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/ee1ba2fa-626f-471f-bb72-1e48a06ff367)
 
-# Opções
+## Opções
 
 **Entradas inválidas:** O programa rejeita qualquer valor de entrada que não seja os que estão no menu.
 
@@ -145,3 +145,31 @@ A terceira é a linha que contém as informações da aresta onde o primeiro nú
 
 ![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/51ae9abc-03b1-46ce-83bd-80dce6ea7a10)
 ![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/2c9c41cc-29b6-4b20-b9a2-832dcc9b7ca1)
+
+**4. Remover aresta:** Pede para o usuário digitar o número dos dois vértices cuja aresta que os interliga será removida, caso eles existam no grafo. A aresta removida não aparecerá no novo grafo gerado.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/d1522c80-b344-458e-9114-fe0ad86ac72b)
+
+**5. Mostrar grafo:** Fornece ao usuário a impressão da iteração mais recente do grafo.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/9a848ea1-9c64-4aa4-937c-11deb5d548b4)
+
+**6. Mostrar conectividade:** Fornece ao usuário o tipo de conectividade do grafo atual.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/ebeafb9f-7a8f-4328-8db7-cfc4649f4ffc)
+
+**7. Mostrar conteúdo do arquivo:** Fornece ao usuário o conteúdo do arquivo do grafo atual em uma outra topologia.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/1aaa676b-b085-4f02-8ba5-0cdd72d52626)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/7cfddabe-c177-4439-bb04-7531f1b306dc)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/c805f360-b885-4dc8-91d9-82a44b537424)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/1c0c602e-face-46e2-a962-1c9a6d4c1dbe)
+
+**8. Salvar no arquivo grafo2.txt:** Salva a iteração atual do grafo em um arquivo .txt separado.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/d6e3fa5e-a627-4914-ab2c-c09677f2e68f)
+
+
+
+
+
