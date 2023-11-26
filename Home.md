@@ -1,8 +1,10 @@
 # Bem vindo a página do GitHub do projeto de Teoria dos Grafos sobre locais de São Paulo
 
-Membros: 
+Membros:  
 
-Enzo Ryo Maeda Kanbayashi
+Enzo Ryo Maeda Kanbayashi - 41928369
+Gustavo Aragão Guedes - 32089678
+Gustavo Fernandes Costa - 32161093
 
 # Projeto - Grafo dos locais de São Paulo
 
