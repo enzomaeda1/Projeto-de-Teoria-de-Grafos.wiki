@@ -193,6 +193,23 @@ A terceira é a linha que contém as informações da aresta onde o primeiro nú
 
 ![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/d094b327-2731-43ac-a48f-86642b40b05b)
 
+## Códigos
+
+**Pasta “Matriz”:**
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/7208b6d8-caf3-4fff-baba-d0dd2b3247af)
+
+**grafo.txt:** arquivo de texto original do grafo sem alterações.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/0e6b6ff4-8fd5-41b3-9b0a-d1498cbc5554)
+
+...
+
+**TGrafo.h :**
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/23fa5124-3cf6-44e2-ba45-1744d5d064ac)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/23a35d55-36ba-4f97-b93b-1f6f0c77af91)
+
 
 
 
