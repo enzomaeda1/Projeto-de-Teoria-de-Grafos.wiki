@@ -210,6 +210,27 @@ A terceira é a linha que contém as informações da aresta onde o primeiro nú
 ![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/23fa5124-3cf6-44e2-ba45-1744d5d064ac)
 ![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/23a35d55-36ba-4f97-b93b-1f6f0c77af91)
 
+**TGrafo.cpp:**
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/50c793ab-3caf-4654-9600-3bd70d81956c)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/5610efd8-e218-452f-8155-ff260fb70024)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/6fa1eb29-7533-4885-bf39-71cecb8d5a60)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/5de57492-16db-4d8e-99fa-74d947221c1f)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/8112bf6c-041a-42f3-a897-1b02e90d79aa)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/5278d649-cca6-4792-96ba-f031d381f211)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/c1734787-eb23-443a-a156-efde2f3a621e)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/c9060dbe-3cc8-4101-9bdf-42f7f86804c4)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/0414a8b5-fd48-44be-b185-cea61b10adb5)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/34540124-bd89-4185-acf0-caf3f4796316)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/ed4e08ac-d7b5-429e-8ae6-83bfad87e1d2)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/44fe11d3-035b-472e-a813-05398a51eb27)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/31558bc5-f498-42ec-a6f4-54e3236db805)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/06ca0c42-6bbe-44ef-9c33-5a3598592b2a)
+
+
+
+
+
 
 
 
