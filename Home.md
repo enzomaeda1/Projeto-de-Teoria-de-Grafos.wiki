@@ -1,4 +1,4 @@
-# Bem vindo a página do github do projeto de Teoria dos Grafos sobre locais de São Paulo
+# Bem vindo a página do GitHub do projeto de Teoria dos Grafos sobre locais de São Paulo
 
 # Projeto - Grafo dos locais de São Paulo
 
