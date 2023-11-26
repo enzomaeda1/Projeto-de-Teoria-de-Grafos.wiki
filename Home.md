@@ -169,6 +169,18 @@ A terceira é a linha que contém as informações da aresta onde o primeiro nú
 
 ![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/d6e3fa5e-a627-4914-ab2c-c09677f2e68f)
 
+**9. Caminhos Mínimos:** Mostra a distância do local inicial que o usuário digita até todos os outros locais da lista.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/5bc5b31c-d4fe-41a2-91b5-eb7f81320d0e)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/a37a3655-5705-445c-b687-eaf29ff94177)
+
+**10. Ver em que grupo cada local esta (Coloracao):** Mostra a qual é a coloração de cada um dos vértices do grafo.
+
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/4869d1fd-40ac-43f8-a7a2-2fefbfd2a52f)
+![image](https://github.com/enzomaeda1/Projeto-de-Teoria-de-Grafos/assets/64610385/efc4b72b-4db4-45f2-85ff-a5236f18c7d1)
+
+11. 
+
 
 
 
